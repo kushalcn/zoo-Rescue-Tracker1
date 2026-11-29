@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Weather App Pro</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #141e30, #243b55, #36a1c5);
+            color: white;
+            text-align: center;
+            padding: 25px;
+     }
+
+        h1 {
+            font-size: 38px;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #d5eaff;
+            margin-bottom: 35px;
+        }
+
+        .weather-card {
+            max-width: 420px;
+            margin: auto;
+            padding: 25px;
+            border: 1px solid #ffffff55;
+            border-radius: 25px;
+            background: #ffffff20;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 10px 30px #0004;
+            transition: 0.3s;
+        }
+
+        .weather-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px #0006;
+        }
+
+        .city {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .weather-icon {
+            font-size: 85px;
+            animation: float 3s infinite alternate;
+        }
+
+        @keyframes float {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(-15px);
+            }
+        }
+
+        #temperature {
+            font-size: 65px;
+            font-weight: bold;
+            margin: 5px;
+            color: #fff3a3;
+        }
+
+        .condition {
+            font-size: 21px;
+            color: #d8efff;
+        }
+
+        .details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .detail-box {
+            background: #ffffff20;
+            padding: 15px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .detail-box:hover {
+            background: #ffffff40;
+            transform: scale(1.05);
+        }
+
+        .detail-box p {
+            margin: 7px;
+        }
+
+        .forecast-section {
+            max-width: 750px;
+            margin: 35px auto;
+        }
+
+        .forecast-section h2 {
+            font-size: 28px;
+        }
+
+        .forecast {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+        }
+
+        .day {
+            background: #ffffff20;
+            border: 1px solid #ffffff44;
+            border-radius: 16px;
+            padding: 15px 5px;
+            transition: 0.3s;
+        }
+
+        .day:hover {
+            transform: translateY(-8px);
+            background: #ffffff40;
+        }
+
+        .day-icon {
+            font-size: 35px;
+            margin: 10px;
+        }
+
+        .day p {
+            font-size: 14px;
+        }
+
+        footer {
+            margin-top: 35px;
+            color: #cceaff;
+        }
+
+        @media(max-width: 600px) {
+            .forecast {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            h1 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🌤️ Weather App Pro</h1>
+    <p class="subtitle">
+        Your daily weather, beautifully presented.
+    </p>
+
+    <div class="weather-card">
+
+        <p class="city">📍 Bengaluru, India</p>
+
+        <div class="weather-icon">🌤️</div>
+
+        <p id="temperature">28°C</p>
+
+        <p class="condition">Partly Cloudy</p>
+
+        <div class="details">
+
+            <div class="detail-box">
+                <p>💧 Humidity</p>
+                <h3>62%</h3>
+            </div>
+
+            <div class="detail-box">
+                <p>💨 Wind Speed</p>
+                <h3>12 km/h</h3>
+            </div>
+
+            <div class="detail-box">
+                <p>🌡️ Feels Like</p>
+                <h3>30°C</h3>
+            </div>
+
+            <div class="detail-box">
+                <p>👁️ Visibility</p>
+                <h3>10 km</h3>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="forecast-section">
+
+        <h2>📅 5-Day Forecast</h2>
+
+        <div class="forecast">
+
+            <div class="day">
+                <b>Monday</b>
+                <div class="day-icon">☀️</div>
+                <p>Sunny</p>
+                <b>30°C</b>
+            </div>
+
+            <div class="day">
+                <b>Tuesday</b>
+                <div class="day-icon">☁️</div>
+                <p>Cloudy</p>
+                <b>27°C</b>
+            </div>
+
+            <div class="day">
+                <b>Wednesday</b>
+                <div class="day-icon">🌧️</div>
+                <p>Rainy</p>
+                <b>24°C</b>
+            </div>
+
+            <div class="day">
+                <b>Thursday</b>
+                <div class="day-icon">🌬️</div>
+                <p>Windy</p>
+                <b>26°C</b>
+            </div>
+
+            <div class="day">
+                <b>Friday</b>
+                <div class="day-icon">⛈️</div>
+                <p>Stormy</p>
+                <b>23°C</b>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        Made with ❤️ using HTML and CSS
+        <p>Weather App Pro © 2026</p>
+    </footer>
+
+</body>
+
+</html>
